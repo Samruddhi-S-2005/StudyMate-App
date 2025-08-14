@@ -1,0 +1,14 @@
+{
+    "student@example.com": {
+        "password": "password",
+        "is_student": true
+    },
+    "ramya@gmail.com": {
+        "password": "ramya",
+        "is_student": false
+    },
+    "ramyamm@gmail.com": {
+        "password": "Ramya@2005",
+        "is_student": false
+    }
+}
